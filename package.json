@@ -28,6 +28,6 @@
     },
     "devDependencies": {
         "jasmine": "^3.5.0",
-        "serve": "^11.3.0"
+        "serve": "^14.2.8"
     }
 }
