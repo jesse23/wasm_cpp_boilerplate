@@ -27,7 +27,7 @@
         "start": "serve public -l 8080"
     },
     "devDependencies": {
-        "jasmine": "^3.5.0",
+        "jasmine": "^3.6.1",
         "serve": "^11.3.0"
     }
 }
